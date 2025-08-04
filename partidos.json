@@ -1,0 +1,197 @@
+[
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Titanes",
+      "escudo": "https://via.placeholder.com/80x80?text=TI",
+      "direccion": "Gimnasio Norte"
+    },
+    "fecha": "2025-08-01",
+    "hora": "18:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "jugado",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 3,
+        "equipo2": 1
+      },
+      "sets": [
+        { "equipo1": 25, "equipo2": 20 },
+        { "equipo1": 22, "equipo2": 25 },
+        { "equipo1": 25, "equipo2": 18 },
+        { "equipo1": 25, "equipo2": 21 }
+      ]
+    },
+    "video": "https://www.youtube.com/embed/ifZIx8Orn9c"
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Fénix",
+      "escudo": "https://via.placeholder.com/80x80?text=FX",
+      "direccion": "Estadio Sur"
+    },
+    "fecha": "2025-08-05",
+    "hora": "20:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "jugado",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 2,
+        "equipo2": 3
+      },
+      "sets": [
+        { "equipo1": 25, "equipo2": 27 },
+        { "equipo1": 25, "equipo2": 23 },
+        { "equipo1": 22, "equipo2": 25 },
+        { "equipo1": 21, "equipo2": 25 },
+        { "equipo1": 13, "equipo2": 15 }
+      ]
+    },
+    "video": ""
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Águilas",
+      "escudo": "https://via.placeholder.com/80x80?text=AG",
+      "direccion": "Complejo Olímpico"
+    },
+    "fecha": "2025-08-08",
+    "hora": "19:30",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "pendiente",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 0,
+        "equipo2": 0
+      },
+      "sets": []
+    },
+    "video": ""
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Spartans",
+      "escudo": "https://via.placeholder.com/80x80?text=SP",
+      "direccion": "Av. Rivales 1010"
+    },
+    "fecha": "2025-08-12",
+    "hora": "21:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "jugado",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 3,
+        "equipo2": 0
+      },
+      "sets": [
+        { "equipo1": 25, "equipo2": 15 },
+        { "equipo1": 25, "equipo2": 18 },
+        { "equipo1": 25, "equipo2": 20 }
+      ]
+    },
+    "video": "https://www.youtube.com/embed/ScMzIvxBSi4"
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Leones",
+      "escudo": "https://via.placeholder.com/80x80?text=LE",
+      "direccion": "Club Oeste"
+    },
+    "fecha": "2025-08-15",
+    "hora": "17:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "jugado",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 2,
+        "equipo2": 3
+      },
+      "sets": [
+        { "equipo1": 25, "equipo2": 27 },
+        { "equipo1": 23, "equipo2": 25 },
+        { "equipo1": 25, "equipo2": 20 },
+        { "equipo1": 22, "equipo2": 25 },
+        { "equipo1": 14, "equipo2": 16 }
+      ]
+    },
+    "video": ""
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Furia",
+      "escudo": "https://via.placeholder.com/80x80?text=FU",
+      "direccion": "Parque Centro"
+    },
+    "fecha": "2025-08-18",
+    "hora": "19:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "pendiente",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 0,
+        "equipo2": 0
+      },
+      "sets": []
+    },
+    "video": ""
+  },
+  {
+    "equipo1": {
+      "nombre": "CPCECABA",
+      "escudo": "https://static.wixstatic.com/media/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg/v1/fill/w_498,h_496,al_c,q_80,enc_auto/5af7e7_8975e64dc1d147f399c7804eb9222010~mv2.jpeg",
+      "direccion": "Bartolomé Mitre 2232"
+    },
+    "equipo2": {
+      "nombre": "Lobos",
+      "escudo": "https://via.placeholder.com/80x80?text=LO",
+      "direccion": "Cancha Central"
+    },
+    "fecha": "2025-08-21",
+    "hora": "20:00",
+    "cancha": "Bartolomé Mitre 2232",
+    "estado": "jugado",
+    "resultado": {
+      "setsGanados": {
+        "equipo1": 3,
+        "equipo2": 2
+      },
+      "sets": [
+        { "equipo1": 25, "equipo2": 23 },
+        { "equipo1": 20, "equipo2": 25 },
+        { "equipo1": 25, "equipo2": 22 },
+        { "equipo1": 23, "equipo2": 25 },
+        { "equipo1": 15, "equipo2": 13 }
+      ]
+    },
+    "video": "https://www.youtube.com/embed/tgbNymZ7vqY"
+  }
+]
